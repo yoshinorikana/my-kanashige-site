@@ -1,0 +1,1205 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>カナシゲ整体 | 岡山・津山・倉敷 出張整体 27年の実績</title>
+  <meta name="description" content="岡山・津山・倉敷の出張整体ならカナシゲ整体。口コミだけで27年。腰痛・肩こり・骨盤矯正・神経痛に対応。出張費無料。初回6,500円。TEL:090-8715-7108">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@300;400;500;600&family=Noto+Sans+JP:wght@300;400;500;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg:       #faf7f2;
+      --bg2:      #f2ebe0;
+      --bg3:      #e8ddd0;
+      --brown:    #6b4c2e;
+      --brown2:   #8a6340;
+      --brown3:   #a87c52;
+      --brown-lt: #c9a47a;
+      --cream:    #fffcf7;
+      --white:    #ffffff;
+      --text:     #2a1f14;
+      --text2:    #574030;
+      --muted:    #7a6050;
+      --border:   rgba(107,76,46,0.18);
+      --border2:  rgba(107,76,46,0.3);
+      --shadow:   0 4px 24px rgba(50,30,10,0.10);
+      --shadow2:  0 8px 40px rgba(50,30,10,0.15);
+    }
+    *, *::before, *::after { margin:0; padding:0; box-sizing:border-box; }
+    html { scroll-behavior:smooth; }
+
+    /* ベースフォントサイズを18pxに設定 */
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: 'Noto Sans JP', sans-serif;
+      font-size: 18px;
+      line-height: 1.85;
+      opacity: 0;
+      animation: pageIn 0.8s ease 0.2s forwards;
+    }
+    @keyframes pageIn {
+      from { opacity:0; transform: translateY(10px); }
+      to   { opacity:1; transform: translateY(0); }
+    }
+
+    /* ===== ヘッダー ===== */
+    header {
+      position: fixed;
+      top:0; left:0; right:0; z-index:900;
+      background: rgba(250,247,242,0.97);
+      backdrop-filter: blur(8px);
+      border-bottom: 2px solid var(--border2);
+      padding: 0 40px;
+      height: 72px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      transition: box-shadow 0.3s;
+    }
+    .header-logo {
+      font-family: 'Noto Serif JP', serif;
+      font-size: 22px;
+      color: var(--brown);
+      letter-spacing: 4px;
+      text-decoration: none;
+      font-weight: 500;
+    }
+    .header-right { display:flex; align-items:center; gap:16px; }
+    .header-hours { font-size: 14px; color: var(--muted); letter-spacing:1px; }
+    .header-tel-btn {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      padding: 12px 24px;
+      background: var(--brown);
+      color: var(--white);
+      font-size: 16px;
+      font-weight: 700;
+      text-decoration: none;
+      border-radius: 40px;
+      letter-spacing: 1px;
+      transition: background 0.25s, transform 0.2s;
+    }
+    .header-tel-btn:hover { background: var(--brown2); transform: translateY(-1px); }
+
+    /* ===== ヒーロー ===== */
+    .hero {
+      min-height: 100vh;
+      background: linear-gradient(155deg, #f5ead8 0%, #ede0cc 55%, #e5d5be 100%);
+      display: flex;
+      align-items: center;
+      padding: 104px 40px 64px;
+      position: relative;
+      overflow: hidden;
+    }
+    .hero::before {
+      content:'';
+      position:absolute; inset:0;
+      background-image: url("data:image/svg+xml,%3Csvg width='40' height='40' viewBox='0 0 40 40' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M20 0 L40 20 L20 40 L0 20 Z' fill='none' stroke='rgba(107,76,46,0.07)' stroke-width='1'/%3E%3C/svg%3E");
+      background-size:40px 40px; pointer-events:none;
+    }
+    .hero-inner {
+      max-width: 1100px; margin:0 auto; width:100%;
+      display: grid; grid-template-columns: 1fr 420px;
+      gap: 60px; align-items: center;
+      position: relative; z-index:2;
+    }
+
+    /* 出張を最優先で伝えるバッジ */
+    .hero-badge-wrap { display:flex; gap:10px; flex-wrap:wrap; margin-bottom:20px; }
+    .hero-badge {
+      display: inline-flex; align-items:center; gap:8px;
+      padding: 8px 18px;
+      background: var(--brown);
+      color: var(--white);
+      border-radius: 40px;
+      font-size: 15px; font-weight:700; letter-spacing:1px;
+    }
+    .hero-badge.outline {
+      background: transparent;
+      border: 2px solid var(--brown);
+      color: var(--brown);
+    }
+
+    /* メインキャッチコピー */
+    .hero-catch {
+      font-family: 'Noto Serif JP', serif;
+      font-size: clamp(36px, 5vw, 60px);
+      color: var(--text);
+      line-height: 1.35;
+      letter-spacing: 2px;
+      font-weight: 500;
+      margin-bottom: 12px;
+    }
+    .hero-catch .brown { color: var(--brown); }
+    .hero-catch .underline {
+      position: relative;
+      display: inline-block;
+    }
+    .hero-catch .underline::after {
+      content:'';
+      position:absolute; bottom:-4px; left:0; right:0;
+      height: 4px;
+      background: var(--brown3);
+      border-radius: 2px;
+    }
+
+    /* サブキャッチ */
+    .hero-subcatch {
+      font-size: 22px;
+      color: var(--brown2);
+      font-weight: 700;
+      letter-spacing: 2px;
+      margin-bottom: 24px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .hero-desc {
+      font-size: 18px;
+      color: var(--text2);
+      line-height: 2.1;
+      margin-bottom: 32px;
+    }
+
+    /* メリットボックス */
+    .hero-merits {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      margin-bottom: 32px;
+    }
+    .merit-item {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      padding: 14px 18px;
+      background: var(--white);
+      border: 1px solid var(--border2);
+      border-radius: 8px;
+      font-size: 17px;
+      color: var(--text);
+      font-weight: 500;
+    }
+    .merit-icon {
+      font-size: 22px;
+      flex-shrink: 0;
+      width: 36px;
+      text-align:center;
+    }
+
+    /* CTAボタン */
+    .hero-cta { display:flex; flex-direction:column; gap:12px; }
+    .btn-tel {
+      display: flex; align-items:center; justify-content:center; gap:10px;
+      padding: 20px 28px;
+      background: var(--brown);
+      color: var(--white);
+      font-size: 24px; font-weight:700;
+      text-decoration:none; border-radius:6px; letter-spacing:2px;
+      transition: background 0.2s, transform 0.2s, box-shadow 0.2s;
+      box-shadow: 0 6px 24px rgba(107,76,46,0.35);
+    }
+    .btn-tel:hover { background:var(--brown2); transform:translateY(-2px); box-shadow:0 10px 32px rgba(107,76,46,0.45); }
+    .btn-note { font-size:15px; color:var(--muted); text-align:center; }
+    .hours-bar {
+      display:flex; align-items:center; gap:12px;
+      padding: 14px 20px;
+      background: var(--white);
+      border: 1px solid var(--border2);
+      border-radius: 8px;
+    }
+    .hours-dot {
+      width:12px; height:12px; background:#4caf70; border-radius:50%; flex-shrink:0;
+      animation: pg 2s infinite;
+    }
+    @keyframes pg {
+      0%,100% { box-shadow:0 0 0 0 rgba(76,175,112,0.4); }
+      50%      { box-shadow:0 0 0 8px rgba(76,175,112,0); }
+    }
+    .hours-text { font-size:17px; color:var(--text2); font-weight:500; }
+
+    /* 右側：バナー */
+    .hero-right {
+      display:grid; grid-template-columns:1fr 1fr; gap:12px;
+    }
+    .banner-card {
+      border-radius:10px; overflow:hidden;
+      box-shadow:var(--shadow2);
+      transition: transform 0.3s;
+    }
+    .banner-card:hover { transform:translateY(-4px); }
+    .banner-card img { width:100%; display:block; height:155px; object-fit:cover; }
+    .banner-card.wide { grid-column: span 2; }
+    .banner-card.wide img { height:195px; }
+
+    /* 統計 */
+    .hero-stats {
+      grid-column: span 2;
+      display:grid; grid-template-columns:repeat(3,1fr); gap:10px;
+      margin-top:4px;
+    }
+    .stat-box {
+      background:var(--white); border:1px solid var(--border2);
+      border-radius:8px; padding:18px 12px; text-align:center;
+    }
+    .stat-num {
+      font-family:'Noto Serif JP',serif;
+      font-size:28px; color:var(--brown); line-height:1; margin-bottom:6px; font-weight:500;
+    }
+    .stat-label { font-size:13px; color:var(--muted); letter-spacing:1px; }
+
+    @keyframes fadeUp {
+      from { opacity:0; transform:translateY(20px); }
+      to   { opacity:1; transform:translateY(0); }
+    }
+
+    /* ===== セクション共通 ===== */
+    section { padding: 100px 40px; }
+    .section-inner { max-width:1000px; margin:0 auto; }
+    .sec-tag {
+      display:inline-flex; align-items:center; gap:10px;
+      font-size:13px; letter-spacing:4px; color:var(--brown2); text-transform:uppercase;
+      margin-bottom:14px;
+    }
+    .sec-tag::before { content:''; width:24px; height:2px; background:var(--brown3); }
+    .sec-title {
+      font-family:'Noto Serif JP',serif;
+      font-size: clamp(28px, 4vw, 44px);
+      color:var(--text); line-height:1.5; letter-spacing:2px;
+      margin-bottom:14px; font-weight:500;
+    }
+    .sec-desc {
+      font-size:18px; color:var(--text2); line-height:2.1;
+      margin-bottom:56px; max-width:620px;
+    }
+
+    /* ===== 症状 ===== */
+    .symptoms { background:var(--white); }
+    .symptoms-grid { display:grid; grid-template-columns:repeat(4,1fr); gap:16px; }
+    .symptom-card {
+      background:var(--bg); border:1px solid var(--border);
+      border-radius:10px; padding:32px 18px; text-align:center;
+      transition: transform 0.3s, box-shadow 0.3s, border-color 0.3s;
+    }
+    .symptom-card:hover { transform:translateY(-6px); box-shadow:var(--shadow2); border-color:var(--brown3); }
+    .symptom-icon { font-size:42px; margin-bottom:14px; }
+    .symptom-name { font-family:'Noto Serif JP',serif; font-size:20px; color:var(--text); margin-bottom:10px; font-weight:500; }
+    .symptom-desc { font-size:16px; color:var(--muted); line-height:1.9; }
+
+    /* ===== 出張強調セクション ===== */
+    .visit-section {
+      background: linear-gradient(160deg, var(--brown) 0%, #5a3c22 100%);
+      position:relative; overflow:hidden;
+    }
+    .visit-section::before {
+      content:''; position:absolute; inset:0;
+      background-image: url("data:image/svg+xml,%3Csvg width='30' height='30' viewBox='0 0 30 30' xmlns='http://www.w3.org/2000/svg'%3E%3Ccircle cx='15' cy='15' r='1.5' fill='rgba(255,255,255,0.06)'/%3E%3C/svg%3E");
+      background-size:30px 30px; pointer-events:none;
+    }
+    .visit-section .sec-tag { color:var(--brown-lt); }
+    .visit-section .sec-tag::before { background:var(--brown-lt); }
+    .visit-section .sec-title { color:var(--bg); }
+    .visit-scene-grid {
+      display:grid; grid-template-columns:repeat(3,1fr); gap:16px;
+      position:relative; z-index:1;
+    }
+    .visit-card {
+      background:rgba(255,255,255,0.08); border:1px solid rgba(255,255,255,0.18);
+      border-radius:10px; padding:36px 24px;
+      transition:background 0.3s;
+    }
+    .visit-card:hover { background:rgba(255,255,255,0.13); }
+    .visit-scene { font-size:13px; letter-spacing:3px; color:var(--brown-lt); margin-bottom:12px; }
+    .visit-title { font-family:'Noto Serif JP',serif; font-size:22px; color:var(--white); margin-bottom:12px; font-weight:500; }
+    .visit-desc { font-size:17px; color:rgba(255,255,255,0.72); line-height:2; }
+
+    /* ===== プロフィール ===== */
+    .profile { background:linear-gradient(160deg,#f2e8d8 0%,#ede0cc 100%); position:relative; overflow:hidden; }
+    .profile-grid { display:grid; grid-template-columns:300px 1fr; gap:60px; align-items:center; }
+    .profile-img-frame { position:relative; }
+    .profile-img-frame img { width:100%; border-radius:10px; display:block; box-shadow:var(--shadow2); }
+    .profile-img-frame::before {
+      content:''; position:absolute; inset:10px -10px -10px 10px;
+      border:2px solid rgba(107,76,46,0.35); border-radius:10px; z-index:-1;
+    }
+    .profile-name { font-family:'Noto Serif JP',serif; font-size:38px; color:var(--brown); letter-spacing:6px; margin-bottom:6px; font-weight:500; }
+    .profile-sub { font-size:15px; color:var(--text2); letter-spacing:3px; margin-bottom:28px; }
+    .profile-text { font-size:17px; color:var(--text2); line-height:2.3; margin-bottom:28px; border-left:4px solid var(--brown3); padding-left:18px; }
+    .profile-points { display:flex; flex-direction:column; gap:10px; }
+    .profile-point {
+      display:flex; align-items:flex-start; gap:12px;
+      padding:16px 18px; background:rgba(255,255,255,0.75); border:1px solid var(--border); border-radius:8px;
+    }
+    .point-mark { color:var(--brown3); font-size:18px; flex-shrink:0; margin-top:2px; }
+    .point-text { font-size:17px; color:var(--text2); line-height:1.8; }
+
+    /* ===== 選ばれる理由 ===== */
+    .reasons { background:var(--bg2); }
+    .reasons-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:16px; }
+    .reason-card {
+      background:var(--white); border:1px solid var(--border); border-radius:10px;
+      padding:38px 26px; position:relative; transition:transform 0.3s,box-shadow 0.3s;
+    }
+    .reason-card:hover { transform:translateY(-4px); box-shadow:var(--shadow2); }
+    .reason-num { font-family:'Noto Serif JP',serif; font-size:52px; color:rgba(107,76,46,0.08); position:absolute; top:10px; right:16px; line-height:1; }
+    .reason-icon { font-size:32px; margin-bottom:14px; }
+    .reason-title { font-family:'Noto Serif JP',serif; font-size:20px; color:var(--text); margin-bottom:10px; font-weight:500; }
+    .reason-desc { font-size:17px; color:var(--muted); line-height:2; }
+
+    /* ===== 継続 ===== */
+    .continuity { background:var(--bg3); }
+    .cont-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:16px; }
+    .cont-card {
+      background:var(--white); border:1px solid var(--border2);
+      border-radius:10px; padding:36px 26px; transition:transform 0.3s,box-shadow 0.3s;
+    }
+    .cont-card:hover { transform:translateY(-4px); box-shadow:var(--shadow2); }
+    .cont-step { font-size:13px; letter-spacing:4px; color:var(--brown3); margin-bottom:14px; }
+    .cont-title { font-family:'Noto Serif JP',serif; font-size:22px; color:var(--text); margin-bottom:12px; font-weight:500; }
+    .cont-desc { font-size:17px; color:var(--muted); line-height:2; }
+
+    /* ===== 施術の流れ ===== */
+    .flow { background:var(--white); }
+    .flow-list { display:flex; flex-direction:column; }
+    .flow-item {
+      display:grid; grid-template-columns:80px 1fr; gap:24px; align-items:flex-start;
+      padding:32px 0; border-bottom:1px solid var(--border);
+    }
+    .flow-item:last-child { border-bottom:none; }
+    .flow-num {
+      width:56px; height:56px; background:var(--bg3); border:2px solid var(--brown3);
+      border-radius:50%; display:flex; align-items:center; justify-content:center;
+      font-family:'Noto Serif JP',serif; font-size:22px; color:var(--brown); flex-shrink:0; font-weight:500;
+    }
+    .flow-title { font-family:'Noto Serif JP',serif; font-size:20px; color:var(--text); margin-bottom:8px; font-weight:500; }
+    .flow-desc { font-size:17px; color:var(--muted); line-height:2; }
+
+    /* ===== バナー ===== */
+    .banners { background:var(--bg2); }
+    .banners-grid { display:grid; grid-template-columns:repeat(4,1fr); gap:14px; }
+    .banner-item { border-radius:10px; overflow:hidden; box-shadow:var(--shadow); transition:transform 0.3s,box-shadow 0.3s; }
+    .banner-item:hover { transform:translateY(-4px); box-shadow:var(--shadow2); }
+    .banner-item img { width:100%; display:block; height:160px; object-fit:cover; }
+
+    /* ===== 料金 ===== */
+    .pricing { background:var(--bg); }
+    .pricing-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:16px; margin-bottom:28px; }
+    .price-card {
+      background:var(--white); border:1px solid var(--border); border-radius:10px;
+      padding:44px 24px; text-align:center; transition:transform 0.3s,box-shadow 0.3s;
+    }
+    .price-card:hover { transform:translateY(-4px); box-shadow:var(--shadow2); }
+    .price-card.featured { background:var(--brown); border-color:var(--brown); position:relative; }
+    .price-badge {
+      position:absolute; top:-14px; left:50%; transform:translateX(-50%);
+      padding:5px 20px; background:var(--brown3); color:var(--white);
+      font-size:13px; letter-spacing:2px; border-radius:20px; white-space:nowrap;
+    }
+    .price-label { font-size:14px; color:var(--muted); letter-spacing:2px; margin-bottom:16px; }
+    .price-card.featured .price-label { color:rgba(255,255,255,0.6); }
+    .price-num { font-family:'Noto Serif JP',serif; font-size:50px; color:var(--brown); line-height:1; margin-bottom:6px; font-weight:500; }
+    .price-card.featured .price-num { color:var(--bg); }
+    .price-unit { font-size:15px; color:var(--muted); margin-bottom:16px; }
+    .price-card.featured .price-unit { color:rgba(255,255,255,0.55); }
+    .price-note { font-size:16px; color:var(--muted); line-height:1.9; }
+    .price-card.featured .price-note { color:rgba(255,255,255,0.7); }
+    .pricing-note {
+      background:var(--white); border:1px solid var(--border);
+      border-left:5px solid var(--brown3); border-radius:6px;
+      padding:20px 24px; font-size:17px; color:var(--text2); line-height:2;
+    }
+
+    /* ===== FAQ ===== */
+    .faq { background:var(--white); }
+    .faq-list { display:flex; flex-direction:column; }
+    .faq-item { border-bottom:1px solid var(--border); overflow:hidden; }
+    .faq-item:first-child { border-top:1px solid var(--border); }
+    .faq-q {
+      display:flex; align-items:center; gap:16px;
+      padding:24px 16px; cursor:pointer; transition:background 0.2s; user-select:none;
+    }
+    .faq-q:hover { background:var(--bg2); }
+    .faq-q-mark {
+      width:36px; height:36px; background:var(--brown3); color:var(--white);
+      border-radius:50%; display:flex; align-items:center; justify-content:center;
+      font-weight:700; font-size:16px; flex-shrink:0;
+    }
+    .faq-q-text { font-size:18px; color:var(--text); font-weight:500; flex:1; line-height:1.6; }
+    .faq-arrow { color:var(--brown3); font-size:20px; transition:transform 0.3s; flex-shrink:0; }
+    .faq-item.open .faq-arrow { transform:rotate(180deg); }
+    .faq-a { max-height:0; overflow:hidden; transition:max-height 0.4s ease; }
+    .faq-item.open .faq-a { max-height:250px; }
+    .faq-a-inner {
+      padding:0 16px 24px 68px;
+      font-size:17px; color:var(--text2); line-height:2.1;
+    }
+    .faq-a-mark { display:inline-block; color:var(--brown3); font-weight:700; margin-right:8px; }
+
+    /* ===== 口コミ（強化版） ===== */
+    .reviews { background:var(--bg2); }
+    .reviews-grid { display:grid; grid-template-columns:repeat(1,1fr); gap:20px; }
+    .review-card {
+      background:var(--white); border:1px solid var(--border); border-radius:10px;
+      padding:36px 32px; transition:transform 0.3s;
+      display:grid; grid-template-columns:1fr auto;
+      gap:0 32px;
+    }
+    .review-card:hover { transform:translateY(-3px); box-shadow:var(--shadow2); }
+    .review-main {}
+    .review-stars { color:var(--brown3); font-size:18px; letter-spacing:3px; margin-bottom:16px; }
+    .review-text { font-size:17px; color:var(--text2); line-height:2.2; margin-bottom:20px; }
+    .review-highlight {
+      font-size:19px; font-weight:700; color:var(--brown);
+      font-family:'Noto Serif JP',serif;
+      border-left:4px solid var(--brown3); padding-left:14px;
+      margin-bottom:20px; line-height:1.8;
+    }
+    .review-author {
+      display:flex; align-items:center; gap:14px;
+      padding-top:18px; border-top:1px solid var(--border);
+    }
+    .review-avatar {
+      width:44px; height:44px; background:var(--bg3);
+      border:2px solid var(--brown3); border-radius:50%;
+      display:flex; align-items:center; justify-content:center;
+      color:var(--brown); font-weight:700; font-size:16px; flex-shrink:0;
+    }
+    .review-name { font-size:16px; font-weight:700; color:var(--text); }
+    .review-meta { font-size:14px; color:var(--muted); }
+    .review-period {
+      grid-column:2;
+      grid-row:1 / span 2;
+      display:flex; flex-direction:column; align-items:center; justify-content:center;
+      padding: 24px 20px;
+      background:var(--bg); border:1px solid var(--border); border-radius:8px;
+      min-width:120px; text-align:center; align-self:start;
+    }
+    .period-num { font-family:'Noto Serif JP',serif; font-size:36px; color:var(--brown); line-height:1; font-weight:500; }
+    .period-label { font-size:13px; color:var(--muted); letter-spacing:1px; margin-top:4px; }
+
+    /* ===== 予約CTA ===== */
+    .cta-section {
+      background:linear-gradient(160deg,#f2e8d8 0%,#e8ddd0 100%);
+      text-align:center; position:relative; overflow:hidden;
+    }
+    .cta-section::before {
+      content:''; position:absolute; inset:0;
+      background-image: url("data:image/svg+xml,%3Csvg width='40' height='40' viewBox='0 0 40 40' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M20 0 L40 20 L20 40 L0 20 Z' fill='none' stroke='rgba(107,76,46,0.06)' stroke-width='1'/%3E%3C/svg%3E");
+      background-size:40px 40px;
+    }
+    .cta-inner { position:relative; z-index:1; }
+    .cta-box {
+      max-width:500px; margin:0 auto;
+      background:var(--white); border:1px solid var(--border2);
+      border-radius:14px; padding:52px 40px; box-shadow:var(--shadow2);
+    }
+    .cta-tel-label { font-size:15px; color:var(--muted); letter-spacing:3px; margin-bottom:10px; }
+    .cta-tel-main { font-family:'Noto Serif JP',serif; font-size:44px; color:var(--brown); letter-spacing:3px; margin-bottom:8px; font-weight:500; }
+    .cta-tel-sub { font-size:16px; color:var(--muted); margin-bottom:24px; }
+    .cta-tel-btn {
+      display:block; padding:22px;
+      background:var(--brown); color:var(--white);
+      font-size:22px; font-weight:700; text-decoration:none;
+      border-radius:6px; letter-spacing:2px;
+      transition:background 0.2s,transform 0.2s;
+      box-shadow:0 6px 20px rgba(107,76,46,0.35); margin-bottom:16px;
+    }
+    .cta-tel-btn:hover { background:var(--brown2); transform:translateY(-2px); }
+    .cta-hours { font-size:16px; color:var(--muted); letter-spacing:1px; }
+    .cta-area { display:flex; justify-content:center; gap:10px; margin-top:24px; flex-wrap:wrap; }
+    .area-tag {
+      padding:8px 18px; background:var(--bg2); border:1px solid var(--border2);
+      border-radius:24px; font-size:15px; color:var(--brown2); letter-spacing:1px;
+    }
+
+    /* ===== フッター ===== */
+    footer { background:#2a1f14; padding:52px 40px 28px; }
+    .footer-inner {
+      max-width:1000px; margin:0 auto;
+      display:grid; grid-template-columns:1fr auto; gap:40px; align-items:start;
+      padding-bottom:28px; border-bottom:1px solid rgba(255,255,255,0.08);
+    }
+    .footer-logo { font-family:'Noto Serif JP',serif; font-size:22px; color:var(--brown-lt); letter-spacing:4px; margin-bottom:14px; font-weight:500; }
+    .footer-info { font-size:16px; color:rgba(255,255,255,0.45); line-height:2.1; }
+    .footer-nav { display:flex; flex-direction:column; gap:10px; text-align:right; }
+    .footer-nav a { font-size:15px; color:rgba(255,255,255,0.38); text-decoration:none; letter-spacing:1px; transition:color 0.2s; }
+    .footer-nav a:hover { color:var(--brown-lt); }
+    .footer-copy { max-width:1000px; margin:20px auto 0; text-align:center; font-size:13px; color:rgba(255,255,255,0.2); letter-spacing:2px; }
+
+    /* ===== スマホ ===== */
+    @media (max-width:768px) {
+      body { font-size:17px; }
+      header { padding:0 16px; height:64px; }
+      .header-hours { display:none; }
+      .header-tel-btn { padding:10px 16px; font-size:15px; }
+      section { padding:64px 20px; }
+      .hero { padding:90px 20px 56px; }
+      .hero-inner { grid-template-columns:1fr; gap:36px; }
+      .hero-right { order:-1; }
+      .hero-stats { grid-template-columns:repeat(3,1fr); }
+      .symptoms-grid { grid-template-columns:repeat(2,1fr); }
+      .visit-scene-grid { grid-template-columns:1fr; }
+      .profile-grid { grid-template-columns:1fr; }
+      .profile-img-frame { max-width:240px; margin:0 auto; }
+      .reasons-grid { grid-template-columns:1fr; }
+      .cont-grid { grid-template-columns:1fr; }
+      .banners-grid { grid-template-columns:repeat(2,1fr); }
+      .pricing-grid { grid-template-columns:1fr; }
+      .review-card { grid-template-columns:1fr; }
+      .review-period { grid-column:1; grid-row:auto; flex-direction:row; gap:8px; min-width:auto; justify-content:flex-start; }
+      .cta-tel-main { font-size:32px; }
+      .cta-box { padding:32px 20px; }
+      .footer-inner { grid-template-columns:1fr; }
+      .footer-nav { text-align:left; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ヘッダー -->
+  <header id="header">
+    <a href="#" class="header-logo">カナシゲ整体</a>
+    <div class="header-right">
+      <span class="header-hours">9:00〜22:00 受付中</span>
+      <a href="tel:09087157108" class="header-tel-btn">📞 090-8715-7108</a>
+    </div>
+  </header>
+
+  <!-- ヒーロー：出張整体を最優先で訴求 -->
+  <section class="hero">
+    <div class="hero-inner">
+      <div>
+        <div class="hero-badge-wrap">
+          <span class="hero-badge">🚗 出張費無料</span>
+          <span class="hero-badge outline">岡山・津山・倉敷 対応</span>
+        </div>
+
+        <h1 class="hero-catch">
+          <span class="underline">あなたのご自宅が</span><br>
+          <span class="brown">整体院になります。</span>
+        </h1>
+
+        <p class="hero-subcatch">
+          移動不要・雨の日も・痛くて動けない日も
+        </p>
+
+        <p class="hero-desc">
+          口コミだけで、おかげさまで27周年。<br>
+          「体が痛くて外出できない」そんな日こそ、<br>
+          カナシゲ整体がご自宅まで伺います。
+        </p>
+
+        <div class="hero-merits">
+          <div class="merit-item">
+            <span class="merit-icon">🏠</span>
+            <span>ご自宅でリラックスしながら受けられる</span>
+          </div>
+          <div class="merit-item">
+            <span class="merit-icon">🌧️</span>
+            <span>雨の日でも、体が痛い日でも来てもらえる</span>
+          </div>
+          <div class="merit-item">
+            <span class="merit-icon">🚗</span>
+            <span>出張費は無料（車で約1時間圏内）</span>
+          </div>
+          <div class="merit-item">
+            <span class="merit-icon">📅</span>
+            <span>9:00〜22:00 当日予約も受付中</span>
+          </div>
+        </div>
+
+        <div class="hero-cta">
+          <a href="tel:09087157108" class="btn-tel">📞 090-8715-7108</a>
+          <p class="btn-note">タップするとそのままお電話できます</p>
+          <div class="hours-bar">
+            <span class="hours-dot"></span>
+            <span class="hours-text">受付中：9:00〜22:00｜完全予約制・当日OK</span>
+          </div>
+        </div>
+
+        <div class="hero-stats">
+          <div class="stat-box">
+            <div class="stat-num">27年</div>
+            <div class="stat-label">創業の実績</div>
+          </div>
+          <div class="stat-box">
+            <div class="stat-num">口コミ</div>
+            <div class="stat-label">のみで継続</div>
+          </div>
+          <div class="stat-box">
+            <div class="stat-num">無料</div>
+            <div class="stat-label">出張費</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-right">
+       <div class="banner-card wide"><img src="images/photo01.png" alt="カナシゲ整体について"></div>
+<div class="banner-card"><img src="images/photo02.png" alt="ご予約について"></div>
+<div class="banner-card"><img src="images/photo03.png" alt="施術の流れ"></div>
+<div class="banner-card"><img src="images/photo04.png" alt="施術料金"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 症状メニュー -->
+  <section class="symptoms" id="menu">
+    <div class="section-inner">
+      <div class="sec-tag">症状・施術メニュー</div>
+      <h2 class="sec-title">こんなお悩みに対応しています</h2>
+      <p class="sec-desc">腰・肩・骨盤・神経など、からだの不調はお気軽にご相談ください。</p>
+      <div class="symptoms-grid">
+        <div class="symptom-card">
+          <div class="symptom-icon">🔴</div>
+          <div class="symptom-name">腰痛</div>
+          <p class="symptom-desc">慢性的な腰の重さや痛み。立ち仕事やデスクワークの方に多い症状です。</p>
+        </div>
+        <div class="symptom-card">
+          <div class="symptom-icon">🔵</div>
+          <div class="symptom-name">肩こり</div>
+          <p class="symptom-desc">首・肩のこわばりや頭痛を伴う肩こり。放置すると悪化することも。</p>
+        </div>
+        <div class="symptom-card">
+          <div class="symptom-icon">🟡</div>
+          <div class="symptom-name">骨盤矯正</div>
+          <p class="symptom-desc">骨盤のゆがみは全身の不調につながります。姿勢の改善にも効果的。</p>
+        </div>
+        <div class="symptom-card">
+          <div class="symptom-icon">🟢</div>
+          <div class="symptom-name">神経痛</div>
+          <p class="symptom-desc">手足のしびれなど。我慢せずにご相談ください。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 出張強調セクション -->
+  <section class="visit-section">
+    <div class="section-inner">
+      <div class="sec-tag">出張整体だからできること</div>
+      <h2 class="sec-title" style="color:var(--bg);margin-bottom:16px;">こんな日も、安心してご利用ください</h2>
+      <p class="sec-desc" style="color:rgba(250,247,242,0.65);margin-bottom:48px;">
+        「整体に行きたいけど、体が痛くて動けない」——<br>そんな方のために、出張整体があります。
+      </p>
+      <div class="visit-scene-grid">
+        <div class="visit-card">
+          <div class="visit-scene">SCENE 01</div>
+          <div class="visit-title">雨の日・寒い日も</div>
+          <p class="visit-desc">外に出るのがつらい天気でも大丈夫。先生がご自宅の玄関まで伺いますので、外出の必要は一切ありません。</p>
+        </div>
+        <div class="visit-card">
+          <div class="visit-scene">SCENE 02</div>
+          <div class="visit-title">痛くて動けない日も</div>
+          <p class="visit-desc">「腰が痛くて車に乗るのもつらい」という方ほど、出張整体が役立ちます。そのままソファや布団の近くで施術を受けられます。</p>
+        </div>
+        <div class="visit-card">
+          <div class="visit-scene">SCENE 03</div>
+          <div class="visit-title">ご高齢の方・介護中の方も</div>
+          <p class="visit-desc">外出が難しいご高齢の方や、介護でなかなか外に出られない方にも多くご利用いただいています。ご家族での同時予約も可能です。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- プロフィール -->
+  <section class="profile" id="about">
+    <div class="section-inner">
+      <div class="sec-tag">施術者プロフィール</div>
+      <div class="profile-grid">
+        <div class="profile-img-frame">
+          <img src="images/photo05.png" alt="金重啓 先生">
+        </div>
+        <div>
+          <div class="profile-name">金重 啓</div>
+          <div class="profile-sub">カナシゲ整体 代表施術者</div>
+          <p class="profile-text">
+            「広告を出さなくても、お客様が紹介してくださる整体師でありたい」という思いで27年間、岡山県内を一軒一軒、お客様のご自宅へ伺ってきました。技術はもちろん、「また来てほしい」と思っていただける人柄と丁寧な施術を何より大切にしています。体が楽になると、毎日が積極的に、快適に変わります。日々、規則正しい生活が遅れることが理想ですがなかなか難しいと思いますのでお困りの方、体のSOSを感じたら、是非一度ご相談ください。
+          </p>
+          <div class="profile-points">
+            <div class="profile-point">
+              <span class="point-mark">✦</span>
+              <span class="point-text">口コミのみで27年継続。広告に頼らない信頼の証</span>
+            </div>
+            <div class="profile-point">
+              <span class="point-mark">✦</span>
+              <span class="point-text">岡山・津山・倉敷など車で約1時間圏内は出張費無料</span>
+            </div>
+            <div class="profile-point">
+              <span class="point-mark">✦</span>
+              <span class="point-text">30代〜80代まで幅広い年代に対応した豊富な経験</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 選ばれる理由 -->
+  <section class="reasons">
+    <div class="section-inner">
+      <div class="sec-tag">選ばれる理由</div>
+      <h2 class="sec-title">カナシゲ整体が選ばれる理由</h2>
+      <div class="reasons-grid">
+        <div class="reason-card">
+          <div class="reason-num">01</div>
+          <div class="reason-icon">🏠</div>
+          <div class="reason-title">ご自宅まで伺います</div>
+          <p class="reason-desc">移動が大変な方も安心。岡山・津山・倉敷など車で約1時間圏内は出張費無料です。</p>
+        </div>
+        <div class="reason-card">
+          <div class="reason-num">02</div>
+          <div class="reason-icon">📅</div>
+          <div class="reason-title">9:00〜22:00の広い受付</div>
+          <p class="reason-desc">朝から夜まで受付。仕事帰りや家事の合間にもご予約いただけます。</p>
+        </div>
+        <div class="reason-card">
+          <div class="reason-num">03</div>
+          <div class="reason-icon">💰</div>
+          <div class="reason-title">明朗な料金設定</div>
+          <p class="reason-desc">初回6,500円・2回目以降5,500円。出張費無料。追加料金は一切いただきません。</p>
+        </div>
+        <div class="reason-card">
+          <div class="reason-num">04</div>
+          <div class="reason-icon">🏆</div>
+          <div class="reason-title">27年の確かな実績</div>
+          <p class="reason-desc">広告なし・口コミのみで27年。技術と人柄への信頼がそのまま実績になっています。</p>
+        </div>
+        <div class="reason-card">
+          <div class="reason-num">05</div>
+          <div class="reason-icon">📋</div>
+          <div class="reason-title">完全予約制で安心</div>
+          <p class="reason-desc">スムーズな施術のために完全予約制。当日予約も空きがあれば対応します。</p>
+        </div>
+        <div class="reason-card">
+          <div class="reason-num">06</div>
+          <div class="reason-icon">👗</div>
+          <div class="reason-title">準備は最小限でOK</div>
+          <p class="reason-desc">Tシャツ・長ズボンなど楽な服装とタオル1枚をご用意いただくだけで大丈夫です。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 継続の大切さ -->
+  <section class="continuity">
+    <div class="section-inner">
+      <div class="sec-tag">整体を続ける意味</div>
+      <h2 class="sec-title">1回より、続けることで<br>本当の効果が出ます</h2>
+      <p class="sec-desc">月2回以上の定期的なケアが、症状の根本改善への近道です。</p>
+      <div class="cont-grid">
+        <div class="cont-card">
+          <div class="cont-step">EFFECT 01</div>
+          <div class="cont-title">痛みの軽減</div>
+          <p class="cont-desc">月2回以上の継続で、慢性的な腰痛・肩こりが徐々に軽くなります。筋肉の緊張が解れ、日常の不快感が少なくなっていきます。</p>
+        </div>
+        <div class="cont-card">
+          <div class="cont-step">EFFECT 02</div>
+          <div class="cont-title">可動域の向上</div>
+          <p class="cont-desc">日常ではほとんど使わない筋肉や関節をほぐすことで、体の動かせる範囲が広がります。「こんなに動くようになった」という声も多く届いています。</p>
+        </div>
+        <div class="cont-card">
+          <div class="cont-step">EFFECT 03</div>
+          <div class="cont-title">根本からの改善</div>
+          <p class="cont-desc">痛みが出てから通うより、定期的なメンテナンスで体の状態をキープ。症状が悪化する前に整えることで、生活の質が大きく変わります。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 施術の流れ -->
+  <section class="flow" id="flow">
+    <div class="section-inner">
+      <div class="sec-tag">施術の流れ</div>
+      <h2 class="sec-title">初めての方も安心。<br>ご予約から施術まで</h2>
+      <div class="flow-list">
+        <div class="flow-item">
+          <div class="flow-num">1</div>
+          <div>
+            <div class="flow-title">お電話でご予約（完全予約制）</div>
+            <p class="flow-desc">090-8715-7108へお電話ください。ご希望の日時・場所・症状をお伝えください。当日でも空きがあれば対応可能です。9:00〜22:00受付中。</p>
+          </div>
+        </div>
+        <div class="flow-item">
+          <div class="flow-num">2</div>
+          <div>
+            <div class="flow-title">ご自宅へお伺い</div>
+            <p class="flow-desc">岡山・津山・倉敷など車で約1時間圏内は出張費無料。玄関でお待ちいただくだけで大丈夫です。</p>
+          </div>
+        </div>
+        <div class="flow-item">
+          <div class="flow-num">3</div>
+          <div>
+            <div class="flow-title">施術スペースの準備</div>
+            <p class="flow-desc">フローリング・畳どちらでもOKです。2〜3畳ほどのスペースとタオル（スポーツタオルまたはバスタオル）をご用意ください。</p>
+          </div>
+        </div>
+        <div class="flow-item">
+          <div class="flow-num">4</div>
+          <div>
+            <div class="flow-title">カウンセリング・施術（約60分）</div>
+            <p class="flow-desc">楽な服装（Tシャツ・長ズボン）でお待ちください。施術中に痛みを感じた場合は遠慮なくおっしゃってください。力の調整をいたします。</p>
+          </div>
+        </div>
+        <div class="flow-item">
+          <div class="flow-num">5</div>
+          <div>
+            <div class="flow-title">アドバイス・次回のご案内</div>
+            <p class="flow-desc">施術後に日常でできるセルフケアをお伝えします。月2回以上の定期的なご利用をおすすめしています。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- バナー -->
+  <section class="banners">
+    <div class="section-inner">
+      <div class="sec-tag">ご案内</div>
+      <h2 class="sec-title">各ページのご案内</h2>
+      <div class="banners-grid">
+        <div class="banner-card wide"><img src="images/photo01.png" alt="カナシゲ整体について"></div>
+        <div class="banner-card"><img src="images/photo02.png" alt="ご予約について"></div>
+        <div class="banner-card"><img src="images/photo03.png" alt="施術の流れ"></div>
+        <div class="banner-card"><img src="images/photo04.png" alt="施術料金"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 料金 -->
+  <section class="pricing" id="pricing">
+    <div class="section-inner">
+      <div class="sec-tag">料金案内</div>
+      <h2 class="sec-title">明朗な料金で安心してご利用いただけます</h2>
+      <div class="pricing-grid">
+        <div class="price-card featured">
+          <div class="price-badge">初めての方</div>
+          <div class="price-label">初回料金</div>
+          <div class="price-num">6,500</div>
+          <div class="price-unit">円（税込）</div>
+          <p class="price-note">カウンセリング・施術込み<br>約60分</p>
+        </div>
+        <div class="price-card">
+          <div class="price-label">2回目以降</div>
+          <div class="price-num">5,500</div>
+          <div class="price-unit">円（税込）</div>
+          <p class="price-note">継続でお得に<br>約60分</p>
+        </div>
+        <div class="price-card">
+          <div class="price-label">出張費</div>
+          <div class="price-num" style="color:var(--brown3);">無料</div>
+          <div class="price-unit">車で約1時間圏内</div>
+          <p class="price-note">追加費用は<br>一切いただきません</p>
+        </div>
+      </div>
+      <div class="pricing-note">
+        💡 <strong>保険適用外です。</strong>整体は医療行為ではない民間療法のため、健康保険は使えません。ご了承ください。<br>
+        💡 <strong>定期的なご利用をおすすめします。</strong>月2回以上のご利用で、痛みの軽減・可動域の向上を実感される方が多数いらっしゃいます。
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="faq" id="faq">
+    <div class="section-inner">
+      <div class="sec-tag">よくある質問</div>
+      <h2 class="sec-title">お客様からよくいただくご質問</h2>
+      <div class="faq-list">
+        <div class="faq-item">
+          <div class="faq-q" onclick="toggleFaq(this)">
+            <span class="faq-q-mark">Q</span>
+            <span class="faq-q-text">予約は必要ですか？</span>
+            <span class="faq-arrow">▼</span>
+          </div>
+          <div class="faq-a"><div class="faq-a-inner"><span class="faq-a-mark">A</span>完全予約制です。出張整体のためスムーズに施術するためにお願いしております。</div></div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-q" onclick="toggleFaq(this)">
+            <span class="faq-q-mark">Q</span>
+            <span class="faq-q-text">当日でも予約はとれますか？</span>
+            <span class="faq-arrow">▼</span>
+          </div>
+          <div class="faq-a"><div class="faq-a-inner"><span class="faq-a-mark">A</span>空きがあれば大丈夫です。まずはお気軽にお電話ください！</div></div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-q" onclick="toggleFaq(this)">
+            <span class="faq-q-mark">Q</span>
+            <span class="faq-q-text">健康保険は使えますか？</span>
+            <span class="faq-arrow">▼</span>
+          </div>
+          <div class="faq-a"><div class="faq-a-inner"><span class="faq-a-mark">A</span>保険適用外です。整体は医療行為ではない民間療法のため保険は使えません。</div></div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-q" onclick="toggleFaq(this)">
+            <span class="faq-q-mark">Q</span>
+            <span class="faq-q-text">出張エリアと出張料金は？</span>
+            <span class="faq-arrow">▼</span>
+          </div>
+          <div class="faq-a"><div class="faq-a-inner"><span class="faq-a-mark">A</span>車でご自宅に伺わせてもらいますので、約1時間位の範囲でしたら無料とさせていただいております。遠くでは津山の方まで行かせて頂いています。一出張につき3〜4人の施術をさせていただいております。</div></div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-q" onclick="toggleFaq(this)">
+            <span class="faq-q-mark">Q</span>
+            <span class="faq-q-text">2人同時に施術してもらえますか？</span>
+            <span class="faq-arrow">▼</span>
+          </div>
+          <div class="faq-a"><div class="faq-a-inner"><span class="faq-a-mark">A</span>基本的には一人一施術で行っていますが、お客様の人数が多い場合は2人でお伺いさせてもらうこともあります。</div></div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-q" onclick="toggleFaq(this)">
+            <span class="faq-q-mark">Q</span>
+            <span class="faq-q-text">施術の際の服装は？</span>
+            <span class="faq-arrow">▼</span>
+          </div>
+          <div class="faq-a"><div class="faq-a-inner"><span class="faq-a-mark">A</span>基本的には楽な服装（Tシャツに長ズボンなど）です。厚い生地ですと施術しにくい場合もあります。スカートなどはご遠慮ください。</div></div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-q" onclick="toggleFaq(this)">
+            <span class="faq-q-mark">Q</span>
+            <span class="faq-q-text">整体って痛くないですか？</span>
+            <span class="faq-arrow">▼</span>
+          </div>
+          <div class="faq-a"><div class="faq-a-inner"><span class="faq-a-mark">A</span>人それぞれ違いますが、力の調整はできますので大丈夫です。施術中に痛みを感じた場合は言っていただければ調整しますのでご安心ください。</div></div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-q" onclick="toggleFaq(this)">
+            <span class="faq-q-mark">Q</span>
+            <span class="faq-q-text">用意するものはありますか？</span>
+            <span class="faq-arrow">▼</span>
+          </div>
+          <div class="faq-a"><div class="faq-a-inner"><span class="faq-a-mark">A</span>施術の際に使用するタオルをご用意ください（スポーツタオル・バスタオル）。</div></div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-q" onclick="toggleFaq(this)">
+            <span class="faq-q-mark">Q</span>
+            <span class="faq-q-text">部屋のスペースはどれくらい必要ですか？</span>
+            <span class="faq-arrow">▼</span>
+          </div>
+          <div class="faq-a"><div class="faq-a-inner"><span class="faq-a-mark">A</span>フローリング・畳どちらでもOKです。2〜3畳ほどのスペースがあれば十分施術可能です。</div></div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-q" onclick="toggleFaq(this)">
+            <span class="faq-q-mark">Q</span>
+            <span class="faq-q-text">整体院に出向けば安くなりますか？</span>
+            <span class="faq-arrow">▼</span>
+          </div>
+          <div class="faq-a"><div class="faq-a-inner"><span class="faq-a-mark">A</span>基本料金は変わりません。出張料は基本的にいただいておりませんので通常料金です。</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 口コミ（強化版・5件） -->
+  <section class="reviews" id="reviews">
+    <div class="section-inner">
+      <div class="sec-tag">お客様の声</div>
+      <h2 class="sec-title">通ってくださっているお客様の声</h2>
+      <p class="sec-desc">「最初は不安だったけれど…」という方ほど、続けてご利用いただいています。</p>
+      <div class="reviews-grid">
+
+        <!-- 口コミ1 -->
+        <div class="review-card">
+          <div class="review-main">
+            <div class="review-stars">★★★★★</div>
+            <p class="review-highlight">「先生が来ると思うと、その日がなんだか楽しみになってきました」</p>
+            <p class="review-text">
+              最初は「自宅に知らない人を上げるのが不安」という気持ちがあって、なかなか連絡できずにいました。でも腰が本当につらくて、雨の日に外出するのがしんどくなってきて、思い切って電話したんです。先生はとても感じのいい方で、施術前にしっかり話を聞いてくださいました。1回目から腰の重さがだいぶ違って、それから月に2〜3回お願いするようになりました。今では先生が来る日が楽しみで、体が軽くなるのと同時に気持ちも明るくなる感じがします。
+            </p>
+            <div class="review-author">
+              <div class="review-avatar">T</div>
+              <div>
+                <div class="review-name">70代女性・腰痛</div>
+                <div class="review-meta">岡山市在住</div>
+              </div>
+            </div>
+          </div>
+          <div class="review-period">
+            <div class="period-num">4年</div>
+            <div class="period-label">継続中</div>
+          </div>
+        </div>
+
+        <!-- 口コミ2 -->
+        <div class="review-card">
+          <div class="review-main">
+            <div class="review-stars">★★★★★</div>
+            <p class="review-highlight">「腕が頭の上まで上がるようになって、自分でも驚いています」</p>
+            <p class="review-text">
+              肩こりがひどくて、朝起きると首が回らないことも多く、ひどいときは頭痛まで出ていました。病院でレントゲンを撮っても異常なし、湿布を出されるだけで何も変わらなくて。知り合いの紹介でカナシゲ整体さんを知り、最初は「整体で本当に変わるのかな」と半信半疑でした。でも3回通ったあたりから、肩が軽くなってきたのが実感できて。今は可動域がだいぶ広がって、以前は上がらなかった腕が頭の上まで届くようになりました。
+            </p>
+            <div class="review-author">
+              <div class="review-avatar">K</div>
+              <div>
+                <div class="review-name">50代男性・肩こり・頭痛</div>
+                <div class="review-meta">倉敷市在住</div>
+              </div>
+            </div>
+          </div>
+          <div class="review-period">
+            <div class="period-num">2年</div>
+            <div class="period-label">継続中</div>
+          </div>
+        </div>
+
+        <!-- 口コミ3 -->
+        <div class="review-card">
+          <div class="review-main">
+            <div class="review-stars">★★★★★</div>
+            <p class="review-highlight">「8年以上通っていますが、今でも毎回体が変わる感覚があります」</p>
+            <p class="review-text">
+              もともと、足がしびれてまともに歩けない時期がありました。友人に「とにかく一度行ってみて」と言われて連絡したのが最初です。正直、出張整体というものを信用していなかったのですが、先生の施術を受けてから数日後、しびれが少し和らいでいるのに気づきました。それから通い続けて10年以上。今は神経痛はほとんどなく、月に2回のメンテナンスとして続けています。先生の技術はもちろんですが、人柄が信頼できるのが一番の理由です。
+            </p>
+            <div class="review-author">
+              <div class="review-avatar">N</div>
+              <div>
+                <div class="review-name">65代女性・神経痛</div>
+                <div class="review-meta">岡山市在住</div>
+              </div>
+            </div>
+          </div>
+          <div class="review-period">
+            <div class="period-num">8年</div>
+            <div class="period-label">以上継続</div>
+          </div>
+        </div>
+
+        <!-- 口コミ4 -->
+        <div class="review-card">
+          <div class="review-main">
+            <div class="review-stars">★★★★★</div>
+            <p class="review-highlight">「高齢の母と2人でお願いしていますが、2人とも顔色が変わりました」</p>
+            <p class="review-text">
+              80代の母が腰痛で外出できなくなっていたとき、出張整体という選択肢を知りました。「自宅まで来てもらえるなら母も受けられる」と思って連絡したところ、私も一緒にお願いすることになりました。母は最初こそ緊張していましたが、先生がゆっくり丁寧に話しかけながら施術してくださったので、すぐにリラックスしていました。今では母が「次はいつ来てくれるの？」と楽しみにしています。私自身も肩の張りがずいぶん楽になりました。
+            </p>
+            <div class="review-author">
+              <div class="review-avatar">H</div>
+              <div>
+                <div class="review-name">60代女性・母娘でご利用</div>
+                <div class="review-meta">津山市在住</div>
+              </div>
+            </div>
+          </div>
+          <div class="review-period">
+            <div class="period-num">3年</div>
+            <div class="period-label">継続中</div>
+          </div>
+        </div>
+
+        <!-- 口コミ5 -->
+        <div class="review-card">
+          <div class="review-main">
+            <div class="review-stars">★★★★☆</div>
+            <p class="review-highlight">「1回で魔法みたいに治るわけじゃないけど、続けたら確実に変わりました」</p>
+            <p class="review-text">
+              正直に言うと、1回目は「あまり変わらなかった」という印象でした。でも先生に「続けることで少しずつ変わっていきます」と言われて、月2回を3ヶ月続けてみました。4ヶ月目あたりから、朝起きたときの腰のだるさが明らかに減っていて。毎日使わない筋肉をほぐしてもらうことで、体の動かせる範囲も広がってきた感じがします。「すぐに治る」を期待していた自分が恥ずかしいくらい、続けることの大切さを実感しています。
+            </p>
+            <div class="review-author">
+              <div class="review-avatar">S</div>
+              <div>
+                <div class="review-name">45代男性・腰痛・体のだるさ</div>
+                <div class="review-meta">岡山県内在住</div>
+              </div>
+            </div>
+          </div>
+          <div class="review-period">
+            <div class="period-num">1年</div>
+            <div class="period-label">継続中</div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- 予約CTA -->
+  <section class="cta-section" id="contact">
+    <div class="section-inner cta-inner">
+      <div class="sec-tag" style="justify-content:center;">ご予約・お問い合わせ</div>
+      <h2 class="sec-title" style="text-align:center;">まずはお気軽に<br>お電話ください</h2>
+      <p class="sec-desc" style="text-align:center;margin:0 auto 40px;">
+        「どんな症状でも相談できるの？」「自分の地域まで来てもらえる？」<br>些細なご質問もお気軽にどうぞ。
+      </p>
+      <div class="cta-box">
+        <div class="cta-tel-label">📞 電話番号</div>
+        <div class="cta-tel-main">090-8715-7108</div>
+        <div class="cta-tel-sub">受付時間：9:00〜22:00</div>
+        <a href="tel:09087157108" class="cta-tel-btn">タップして電話する</a>
+        <div class="cta-hours">出張費無料｜完全予約制｜当日予約OK（空き次第）</div>
+      </div>
+      <div class="cta-area">
+        <span class="area-tag">📍 岡山市</span>
+        <span class="area-tag">📍 倉敷市</span>
+        <span class="area-tag">📍 津山市</span>
+        <span class="area-tag">📍 岡山県内 広域対応</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- フッター -->
+  <footer>
+    <div class="footer-inner">
+      <div>
+        <div class="footer-logo">カナシゲ整体</div>
+        <div class="footer-info">
+          施術者：金重 啓<br>
+          対応エリア：岡山・津山・倉敷など岡山県内広域<br>
+          営業時間：9:00〜22:00（完全予約制）<br>
+          電話：090-8715-7108｜出張費：無料（車で約1時間圏内）
+<h4>個人情報保護方針</h4>
+    <p>
+カナシゲ整体（以下「当社」）は、以下のとおり個人情報保護方針を定め、個人情報保護の仕組みを構築し、全従業員に個人情報保護の重要性の認識と取組みを徹底させることにより、個人情報の保護を推進致します。
+
+個人情報の管理:当社は、お客さまの個人情報を正確かつ最新の状態に保ち、個人情報への不正アクセス・紛失・破損・改ざん・漏洩などを防止するため、セキュリティシステムの維持・管理体制の整備・社員教育の徹底等の必要な措置を講じ、安全対策を実施し個人情報の厳重な管理を行ないます。
+個人情報の利用目的:お客さまからお預かりした個人情報は、当社からのご連絡や業務のご案内やご質問に対する回答として、電子メールや資料のご送付に利用いたします。
+個人情報の第三者への開示・提供の禁止:当社は、お客さまよりお預かりした個人情報を適切に管理し、次のいずれかに該当する場合を除き、個人情報を第三者に開示いたしません。
+お客さまの同意がある場合:お客さまが希望されるサービスを行なうために当社が業務を委託する業者に対して開示する場合
+法令に基づき開示することが必要である場合:個人情報の安全対策
+当社は、個人情報の正確性及び安全性確保のために、セキュリティに万全の対策を講じています。:ご本人の照会
+お客さまがご本人の個人情報の照会・修正・削除などをご希望される場合には、ご本人であることを確認の上、対応させていただきます。
+法令、規範の遵守と見直し:当社は、保有する個人情報に関して適用される日本の法令、その他規範を遵守するとともに、本ポリシーの内容を適宜見直し、その改善に努めます。
+お問い合せ:当社の個人情報の取扱に関するお問い合せは下記までご連絡ください。<br>
+
+カナシゲ整体<br>
+〒709-0843　岡山県岡山市東区瀬戸町弓削494<br>
+Mail:info@kanashige.net<br>
+    </p>   
+</div>
+</section>
+      </div>
+      <nav class="footer-nav">
+        <a href="#menu">施術メニュー</a>
+        <a href="#about">施術者紹介</a>
+        <a href="#flow">施術の流れ</a>
+        <a href="#pricing">料金案内</a>
+        <a href="#faq">よくある質問</a>
+        <a href="#reviews">お客様の声</a>
+        <a href="#contact">ご予約</a>
+        <a href="#privacy">個人情報保護方針</a>
+      </nav>
+</div>
+
+    
+</section>
+    </div>
+    <div class="footer-copy">©出張整体のカナシゲ整体 All Rights Reserved.</div>
+  </footer>
+
+  <script>
+    // ヘッダーのシャドウ
+    window.addEventListener('scroll', () => {
+      const h = document.getElementById('header');
+      h.style.boxShadow = window.scrollY > 60 ? '0 2px 16px rgba(50,30,10,0.12)' : 'none';
+    });
+
+    // FAQアコーディオン
+    function toggleFaq(el) {
+      const item = el.parentElement;
+      const isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(i => i.classList.remove('open'));
+      if (!isOpen) item.classList.add('open');
+    }
+  </script>
+</body>
+</html>
